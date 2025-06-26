@@ -35,7 +35,3 @@
 * [\[T03\] Política]()
 * [\[T04\] Plantilla]()
 * [\[T05\] Estándar]()
-
-### Directorios de archivos
-***
-* [Departamento](https://github.com/novaDepto/Nova/wiki/Directorio-de-archivos-del-departamento)
